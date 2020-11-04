@@ -1,5 +1,7 @@
 Engine objects are instances of core objects which are created, updated, and managed by the game engine.  There are a few ways to access the instances, and custom engine objects can be created during game development.
 
+Each instance is globally shared everywhere in one game context (in the same thread).  Each game context creates its own instances.
+
 ## Creating new Engine Objects
 Classes annotated with `@RegisterObject` will automatically be created when the game boots.  The engine will create an instance of the following class automatically (with no additional calls in the main game class):
 
