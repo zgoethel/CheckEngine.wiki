@@ -29,7 +29,7 @@ public class MyEngineObject implements Initializable
     @Override
     public void initialize()
     {
-        // Set up things here; called only once when the game is booting
+        // Set up things here; called only once while the game is booting
     }
 }
 ```
