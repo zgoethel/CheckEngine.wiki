@@ -35,7 +35,7 @@ public class MyEngineObject implements Initializable
 ```
 
 ### `Updatable`
-Similarly, classes implementing `Updatable` will be updated each engine frame.  Updates are performed after the screen buffers are cleared, before the window buffers are swapped.  This means objects can be rendered from this method, but there is little guarantee that rendering will execute in the expected order.
+Similarly, classes implementing `Updatable` will be updated each engine frame.  Updates are performed after the screen buffers are cleared and before the window buffers are swapped.  This means objects can be rendered from this method, but there is little guarantee that rendering will execute in the expected order.
 
 ```java
 @RegisterObject
