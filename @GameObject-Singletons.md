@@ -52,3 +52,52 @@ public class MyEngineObject implements Initializable, Updatable
     }
 }
 ```
+
+## Accessing Engine Objects
+Instances of engine objects (including basic engine utilities, any classes annotated with `@RegisterObject`, and the game instance itself) can be accessed through several channels.
+ * Create a class field annotated with `@EngineObject` in one of the following locations:
+     * Any class annotated with `@RegisterObject`
+     * The main game class (which is a game object itself)
+     * Any class which extends `EngineAware` (an abstract class)
+ * Manually access it via `EngineObjectsImpl.get<MyEngineObject>().get(0)`
+     * This is not recommended as it is implementation
+     * This is an inline function which only works in Kotlin
+
+### Code Examples for the `@EngineObject` Annotation
+
+```java
+@RegisterObject
+public class MyEngineObject
+{
+    // This field's value will automatically be set to the instance of
+    // the main game class (or whatever class the type indicates)
+    @EngineObject
+    private GameMainClass gameInstance;
+
+    // . . .
+}
+```
+
+```java
+public class GameMainClass implements CheckGame
+{
+    // This field's value will automatically be set to the instance of
+    // MyEngineObject (or whatever class the type indicates)
+    @EngineObject
+    private MyEngineObject engineObject;
+
+    // . . .
+}
+```
+
+```java
+public class MyEngineAwareObject extends EngineAware
+{
+    // This field's value will automatically be set for any instances created
+    // of this type (any time a MyEngineAwareObject is created)
+    @EngineObject
+    private MyEngineObject engineObject;
+
+    // . . .
+}
+```
