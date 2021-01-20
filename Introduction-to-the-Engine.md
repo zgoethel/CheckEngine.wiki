@@ -7,11 +7,11 @@ Please also install your preferred distribution of JDK/JRE 8 or above.
 ## Starting a project
 
 ### Main game class and booting
-The game is booted by passing an instance to the `Check` class.  The engine will take care of creating graphical contexts and engine objects as appropriate for the game's main class.
+The game is booted by passing an instance to the `Check` class.  The engine will take care of creating graphical contexts and engine objects as appropriate for the game's main class.  Simply provide an instance of a class extending `CheckGame` to get started.
 
 After the game is booted, the engine must also [sit on the main thread](https://www.glfw.org/docs/3.3.2/intro_guide.html#thread_safety) until all contexts are closed.
 
-Additionally, notice the initialization and update functions.  They are called at the start of the game and each time the game renders respectively.  The game main class must also provide basic profile information so that the engine can start correctly.  For a more detailed explanation about the `@EngineObject` annotated field, see that section of the wiki.
+Additionally, notice the initialization and update functions.  They are called at the start of the game and each time the game renders respectively.  The game main class must also provide basic profile information so that the engine can start correctly.  For additional details about how to add more engine object modules (each of which can have their own `initialize` and `update`), see the `@EngineObject` section of this wiki.
 
 ```java
 public class GameMainClass implements CheckGame
@@ -47,3 +47,22 @@ public class GameMainClass implements CheckGame
     }
 }
 ```
+
+Running the above example should result in a blank window titled "Example Game (Version)."
+
+### Loading resources
+Game resource files can be stored in multiple locations.  There are a couple of basic ways to access resources: in files and on the classpath.
+
+In future examples, some methods will ask for a parameter of type `Resource`.  Depending on where the desired resource is, use the appropriate method in the `Resource` factory.  These instances can then be used to construct textures, shaders, levels, and more.
+
+```java
+// Load a file from the working directory
+Resource fromFile = Resource.fromFile("assets/textures/example.png");
+
+// Load a file from the classpath
+Resource fromClasspath = Resource.fromClasspath("textures/example.png");
+```
+
+The full text content of any resource can be read in by calling `resource.getTextContents()`.
+
+These resource types will be used in upcoming wiki pages.
