@@ -31,7 +31,7 @@ The texture loader can also handle _square_ animated GIFs.  Address the GIF just
 
 ```java
 // In the initialization:
-animated = Texture.load(Resource.fromFile("textures/weapon.png");
+animated = Texture.load(Resource.fromFile("textures/weapon.gif");
 
 // In the updating:
 animated.bind();
