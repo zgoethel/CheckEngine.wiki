@@ -6,6 +6,7 @@ A GLSL shader program can be loaded and compiled by providing two `Resource` ins
 
 ```java
 Shader defaultShader = Shader.create(
+    // Load the default shaders provided with the engine
     Resource.fromClasspath("shaders/textured.vert"),
     Resource.fromClasspath("shaders/textured.frag")
 );
