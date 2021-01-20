@@ -1,6 +1,6 @@
 ## Shader program
 
-The graphical engine of this project uses modern versions of OpenGL.  On the PC platform, OpenGL 4.3 Core is used.  On embedded systems, OpenGL ES 3.0 is used.  Both of these versions are at feature parody, and both require the user to define their own shading pipeline.  A basic default shader is provided by the engine.  For reference, refer to the default [vertex](https://github.com/zgoethel/CheckEngine/blob/kt/src/main/resources/shaders/textured.vert) and [fragment](https://github.com/zgoethel/CheckEngine/blob/kt/src/main/resources/shaders/fragment.vert) shaders.  These simple GLSL sources will provide everything required to draw basic geometry with texturing and colors.
+The graphical engine of this project uses modern versions of OpenGL.  On the PC platform, OpenGL 4.3 Core is used.  On embedded systems, OpenGL ES 3.0 is used.  Both of these versions are at feature parody, and both require the user to define their own shading pipeline.  A basic default shader is provided by the engine.  For reference, refer to the default [vertex](https://github.com/zgoethel/CheckEngine/blob/kt/src/main/resources/shaders/textured.vert) and [fragment](https://github.com/zgoethel/CheckEngine/blob/kt/src/main/resources/shaders/textured.frag) shaders.  These simple GLSL sources will provide everything required to draw basic geometry with texturing and colors.
 
 A GLSL shader program can be loaded and compiled by providing two `Resource` instances; a vertex shader and a fragment shader.
 
