@@ -5,12 +5,13 @@ The graphical engine of this project uses modern versions of OpenGL.  On the PC 
 A GLSL shader program can be loaded and compiled by providing two `Resource` instances; a vertex shader and a fragment shader.
 
 ```java
+// Load the default shaders provided with the engine
 Shader defaultShader = Shader.create(
-    // Load the default shaders provided with the engine
     Resource.fromClasspath("shaders/textured.vert"),
     Resource.fromClasspath("shaders/textured.frag")
 );
 
+// Bind this program for use
 defaultShader.use();
 ```
 
@@ -100,3 +101,5 @@ public class GameMainClass implements CheckGame
     // . . .
 }
 ```
+
+When running this example, you may not see anything.  This is because no texture is bound.  Don't worry, there is square on screen!  It's just black on black.
