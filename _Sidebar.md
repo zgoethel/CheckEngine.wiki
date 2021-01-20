@@ -1,6 +1,6 @@
 ## Design
 
- [Introduction to the Engine](https://github.com/zgoethel/CheckEngine/wiki/Introduction-to-the-Engine)	
+ [Introduction to the Engine](https://github.com/zgoethel/CheckEngine/wiki/Home)	
 
  [`@EngineObject` Singletons](https://github.com/zgoethel/CheckEngine/wiki/@EngineObject-Singletons)
 
