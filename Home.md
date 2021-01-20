@@ -1,3 +1,5 @@
+## Introduction to the engine
+
 Welcome to the CheckEngine wiki!
 
 To follow the guides presented in this wiki, it is recommended to have an installation of a Gradle-capable IDE (e.g. Eclipse or IntelliJ).  The easiest way to develop with this engine is to download the complete source and include it as a Gradle sub-module.  The Kotlin portions of the engine will require either IntelliJ or the Eclipse Kotlin extension (the former is more reliable).
