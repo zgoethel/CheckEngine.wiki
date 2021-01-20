@@ -16,7 +16,7 @@ defaultShader.use();
 While the default shader is in use, the `Renderer` engine object will be able to draw simple geometry.
 
 ### Applying transformations
-The default pipeline also provides a set of matrices used to manipulate what you see on screen.  Two matrices are managed, called the projection matrix and the model matrix.  The projection matrix allows for perspective and orthographic projection.  Use this matrix to change the bounds of the screen, such as setting the coordinates on screen to range from -1 to 1.
+The default pipeline also provides a set of matrices used to manipulate what you see on screen.  Two matrices are managed, called the projection matrix and the model matrix.  The projection matrix allows for perspective and orthographic projection.  Use this matrix to change the bounds of the screen, such as setting the coordinates on screen to range from negative one to positive one.
 
 ```java
 public class GameMainClass implements CheckGame
@@ -53,7 +53,7 @@ matrices.getModel()
 
 ### Drawing the first quad
 
-Test the pipeline by attempting to draw a quad covering the middle of the screen.  The screen's coordinates span from a -1 to a 1.  In order to draw a rectangle in the center of the screen, use the `Renderer` engine object to draw a rectangle at (-0.5, -0.5) with a width and height of 1.
+Test the pipeline by attempting to draw a quad covering the middle of the screen.  The screen's coordinates span from a -1 to a 1.  In order to draw a rectangle in the center of the screen, use the `Renderer` engine object to draw a rectangle at (-0.5, -0.5) with a width and height of one.
 
 In order to use the renderer, add an `@EngineObject` annotation to the main class for the `Renderer` instance.
 
