@@ -10,6 +10,8 @@
  * [`Updatable`](https://github.com/zgoethel/CheckEngine/wiki/@EngineObject-Singletons#updatable)
  * [Accessing Engine Objects](https://github.com/zgoethel/CheckEngine/wiki/@EngineObject-Singletons#accessing-engine-objects)
 
+## Rendering
+
  [Preparing the Pipeline](https://github.com/zgoethel/CheckEngine/wiki/Preparing-the-Pipeline)
  * [Shader program](https://github.com/zgoethel/CheckEngine/wiki/Preparing-the-Pipeline#shader-program)
  * [Applying transformations](https://github.com/zgoethel/CheckEngine/wiki/Preparing-the-Pipeline#applying-transformations)
